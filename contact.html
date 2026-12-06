@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="description" content="Contact IntelliSoft Infra for technology, software, cloud and IT infrastructure solutions.">
+  <title>Contact Us | IntelliSoft Infra</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #FFFFFF;
+      color: #000000;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .christmas-lights {
+      height: 30px;
+      background:
+        radial-gradient(circle at 5% 50%, #C62828 4px, transparent 5px),
+        radial-gradient(circle at 15% 50%, #1B6B42 4px, transparent 5px),
+        radial-gradient(circle at 25% 50%, #D4A017 4px, transparent 5px),
+        radial-gradient(circle at 35% 50%, #C62828 4px, transparent 5px),
+        radial-gradient(circle at 45% 50%, #1B6B42 4px, transparent 5px),
+        radial-gradient(circle at 55% 50%, #D4A017 4px, transparent 5px),
+        radial-gradient(circle at 65% 50%, #C62828 4px, transparent 5px),
+        radial-gradient(circle at 75% 50%, #1B6B42 4px, transparent 5px),
+        radial-gradient(circle at 85% 50%, #D4A017 4px, transparent 5px),
+        radial-gradient(circle at 95% 50%, #C62828 4px, transparent 5px);
+      border-bottom: 1px solid #EEEEEE;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #000000;
+    }
+
+    .logo {
+      width: 42px;
+      height: 42px;
+      background: #000000;
+      color: #FFFFFF;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+    }
+
+    .brand strong {
+      font-size: 19px;
+    }
+
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+      margin-left: 24px;
+    }
+
+    nav a:hover {
+      color: #1B6B42;
+    }
+
+    main {
+      flex: 1;
+      padding: 65px 8%;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .intro .eyebrow {
+      color: #1B6B42;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 5vw, 58px);
+      margin: 18px 0;
+    }
+
+    .intro p {
+      color: #666666;
+      font-size: 16px;
+      line-height: 1.8;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .contact-container {
+      max-width: 1050px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 35px;
+    }
+
+    .contact-info {
+      background: #000000;
+      color: #FFFFFF;
+      padding: 40px;
+      border-radius: 14px;
+    }
+
+    .contact-info h2 {
+      font-size: 27px;
+      margin-top: 0;
+    }
+
+    .contact-info > p {
+      color: #CCCCCC;
+      line-height: 1.7;
+      font-size: 14px;
+      margin-bottom: 35px;
+    }
+
+    .info-item {
+      margin: 27px 0;
+    }
+
+    .info-item .icon {
+      color: #E5BE55;
+      font-size: 20px;
+      margin-bottom: 9px;
+    }
+
+    .info-item strong {
+      display: block;
+      margin-bottom: 7px;
+    }
+
+    .info-item span {
+      color: #CCCCCC;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .contact-form {
+      padding: 35px;
+      border: 1px solid #E5E5E5;
+      border-radius: 14px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+    }
+
+    .contact-form h2 {
+      margin-top: 0;
+      font-size: 25px;
+    }
+
+    .contact-form > p {
+      color: #666666;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 19px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #DDDDDD;
+      border-radius: 7px;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      outline: none;
+      background: #FAFAFA;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #1B6B42;
+      background: #FFFFFF;
+    }
+
+    textarea {
+      min-height: 125px;
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 7px;
+      background: #000000;
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #1B6B42;
+    }
+
+    .festive-note {
+      text-align: center;
+      margin: 45px 0 10px;
+      color: #B3262D;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #000000;
+      color: #FFFFFF;
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+    }
+
+    footer span {
+      color: #E5BE55;
+    }
+
+    @media (max-width: 750px) {
+      header {
+        padding: 20px 6%;
+      }
+
+      nav a {
+        margin-left: 12px;
+        font-size: 12px;
+      }
+
+      main {
+        padding: 45px 6%;
+      }
+
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-info, .contact-form {
+        padding: 28px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .brand strong {
+        font-size: 15px;
+      }
+
+      nav a {
+        margin-left: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="christmas-lights"></div>
+
+  <header>
+    <a href="index.html" class="brand">
+      <div class="logo">✦</div>
+      <strong>IntelliSoft Infra</strong>
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <div class="eyebrow">LET'S CONNECT</div>
+      <h1>Contact Us<span style="color:#1B6B42;">.</span></h1>
+      <p>
+        Have a project in mind or looking for the right technology partner?
+        We'd love to hear from you. Let's build something great together.
+      </p>
+    </section>
+
+    <section class="contact-container">
+
+      <div class="contact-info">
+        <h2>Get in Touch</h2>
+
+        <p>
+          Connect with our team to discuss your technology requirements,
+          business ideas and digital transformation goals.
+        </p>
+
+        <div class="info-item">
+          <div class="icon">✉</div>
+          <strong>Email Us</strong>
+          <span>YOUR BUSINESS EMAIL</span>
+        </div>
+
+        <div class="info-item">
+          <div class="icon">☎</div>
+          <strong>Call Us</strong>
+          <span>YOUR BUSINESS PHONE NUMBER</span>
+        </div>
+
+        <div class="info-item">
+          <div class="icon">⌖</div>
+          <strong>Our Office</strong>
+          <span>YOUR BUSINESS ADDRESS</span>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h2>Send Us a Message</h2>
+        <p>Fill out the form below and tell us how we can help.</p>
+
+        <form id="contactForm">
+
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name"
+              placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email"
+              placeholder="Enter your email address" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+              placeholder="Enter your phone number">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject *</label>
+            <input type="text" id="subject" name="subject"
+              placeholder="What is this regarding?" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message *</label>
+            <textarea id="message" name="message"
+              placeholder="Tell us about your requirements..."
+              required></textarea>
+          </div>
+
+          <button type="submit">Send Message →</button>
+
+        </form>
+      </div>
+
+    </section>
+
+    <div class="festive-note">
+      ✨ Season's Greetings! Wishing You Joy, Success & New Beginnings. 🎄
+    </div>
+
+  </main>
+
+  <footer>
+    © 2026 IntelliSoft Infra. All rights reserved.
+    <br><br>
+    <span>🎄 Merry Christmas & Happy New Year! 🎁</span>
+  </footer>
+
+</body>
+</html>
