@@ -3,70 +3,104 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Discover technology solutions from Intellisoft Infra for digital transformation, cloud, enterprise systems and automation.">
   <title>Technology Solutions | Intellisoft Infra</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Add shared header here -->
+<header>
+  <a href="index.html" class="brand"><div class="logo">✦</div><strong>Intellisoft Infra</strong></a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html">Services</a>
+    <a href="solutions.html" class="active" aria-current="page">Solution</a>
+    <a href="support.html">Support</a>
+    <a href="contact.html" class="nav-contact">Contact Us</a>
+  </nav>
+</header>
 
 <main>
   <section class="page-hero">
     <span class="eyebrow">OUR SOLUTIONS</span>
-    <h1>Turning Technology into <span>Business Possibilities.</span></h1>
+    <h1>Connecting Technology <span>With Business Goals.</span></h1>
     <p>
-      Integrated technology approaches to address business
-      challenges and support digital transformation.
+      Every business has different challenges. We focus on
+      understanding those needs and exploring technology
+      solutions that support practical outcomes.
     </p>
   </section>
 
-  <section class="section">
-    <div class="section-container">
-      <div class="service-grid">
+  <section class="content-section">
+    <div class="content-container">
+      <div class="content-heading">
+        <h2>Solutions Designed Around Your Needs</h2>
+        <p>
+          Explore areas where technology can help improve
+          operations, enable innovation and support growth.
+        </p>
+      </div>
 
-        <article class="service-card">
-          <span>01</span>
-          <h2>Digital Transformation</h2>
-          <p>Modernize business processes and technology environments with practical digital strategies.</p>
+      <div class="content-grid">
+        <article class="content-card">
+          <span class="card-symbol">↗</span>
+          <h3>Digital Transformation</h3>
+          <p>Modernise processes and explore digital capabilities that support business evolution.</p>
         </article>
-
-        <article class="service-card">
-          <span>02</span>
-          <h2>Enterprise Technology</h2>
-          <p>Connect business systems and technology platforms to support operational needs.</p>
+        <article class="content-card">
+          <span class="card-symbol">▤</span>
+          <h3>Enterprise Technology</h3>
+          <p>Connect business systems and technology environments to support organisational needs.</p>
         </article>
-
-        <article class="service-card">
-          <span>03</span>
-          <h2>Cloud & Infrastructure</h2>
-          <p>Build flexible and scalable technology environments aligned with business requirements.</p>
+        <article class="content-card">
+          <span class="card-symbol">☁</span>
+          <h3>Cloud & Infrastructure</h3>
+          <p>Build technology foundations with an emphasis on flexibility, reliability and scale.</p>
         </article>
-
-        <article class="service-card">
-          <span>04</span>
-          <h2>Intelligent Automation</h2>
-          <p>Identify opportunities to simplify repetitive processes through automation.</p>
+        <article class="content-card">
+          <span class="card-symbol">✦</span>
+          <h3>Intelligent Automation</h3>
+          <p>Identify workflows where automation and intelligent tools may improve efficiency.</p>
         </article>
-
-        <article class="service-card">
-          <span>05</span>
-          <h2>Technology Integration</h2>
-          <p>Bring applications, platforms and systems together for connected workflows.</p>
+        <article class="content-card">
+          <span class="card-symbol">⟷</span>
+          <h3>Technology Integration</h3>
+          <p>Bring applications, platforms and services together through appropriate integrations.</p>
         </article>
-
-        <article class="service-card">
-          <span>06</span>
-          <h2>IT Consulting</h2>
-          <p>Technology planning and guidance to help businesses make informed IT decisions.</p>
+        <article class="content-card">
+          <span class="card-symbol">◎</span>
+          <h3>IT Consulting</h3>
+          <p>Technology guidance to help evaluate requirements, priorities and implementation approaches.</p>
         </article>
-
       </div>
     </div>
   </section>
+
+  <section class="page-cta">
+    <h2>Let's Find the Right Solution.</h2>
+    <p>Share your business challenge and let's explore the technology approach that may fit your needs.</p>
+    <a href="contact.html">Talk to Our Team</a>
+  </section>
 </main>
 
-<!-- Add shared footer here -->
-
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand"><strong>Intellisoft Infra</strong><p>Empowering Businesses Through Intelligent Technology.</p></div>
+    <div><strong>Explore</strong><div class="footer-links">
+      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a>
+      <a href="solutions.html">Solution</a><a href="support.html">Support</a><a href="contact.html">Contact Us</a>
+    </div></div>
+    <div><strong>Legal</strong><div class="footer-links">
+      <a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a href="cookie-policy.html">Cookie Policy</a>
+    </div></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span class="current-year"></span> Intellisoft Infra. All rights reserved.</span>
+    <span>Empowering Businesses Through Intelligent Technology.</span>
+  </div>
+</footer>
+<script>document.querySelectorAll(".current-year").forEach(el => el.textContent = new Date().getFullYear());</script>
 </body>
 </html>
-
