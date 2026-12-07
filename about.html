@@ -2,278 +2,111 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Learn about Intellisoft Infra, our mission, vision and commitment to empowering businesses through intelligent technology.">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About Us | Intellisoft Infra</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: #ffffff;
-      color: #111111;
-      line-height: 1.7;
-    }
-
-    header {
-      padding: 22px 7%;
-      border-bottom: 1px solid #eeeeee;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .brand {
-      font-size: 19px;
-      font-weight: 800;
-      letter-spacing: 1px;
-    }
-
-    nav a {
-      color: #333333;
-      text-decoration: none;
-      margin-left: 28px;
-      font-size: 14px;
-    }
-
-    nav a:hover,
-    nav a.active {
-      color: #000000;
-      font-weight: bold;
-    }
-
-    .about-hero {
-      padding: 95px 7% 65px;
-      text-align: center;
-      background: #f7f7f7;
-    }
-
-    .eyebrow {
-      font-size: 11px;
-      letter-spacing: 3px;
-      font-weight: bold;
-      color: #777777;
-    }
-
-    .about-hero h1 {
-      font-size: clamp(38px, 6vw, 64px);
-      line-height: 1.15;
-      margin: 20px 0;
-      letter-spacing: -2px;
-    }
-
-    .about-hero h1 span {
-      color: #888888;
-    }
-
-    .about-hero p {
-      max-width: 680px;
-      margin: auto;
-      color: #666666;
-      font-size: 16px;
-    }
-
-    .container {
-      max-width: 1150px;
-      margin: auto;
-      padding: 75px 7%;
-    }
-
-    .intro {
-      text-align: center;
-      max-width: 850px;
-      margin: auto auto 65px;
-    }
-
-    .intro h2 {
-      font-size: 32px;
-      margin-bottom: 18px;
-    }
-
-    .intro p {
-      color: #666666;
-      font-size: 15px;
-    }
-
-    .values {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 25px;
-    }
-
-    .value-card {
-      padding: 38px;
-      border: 1px solid #e5e5e5;
-      transition: 0.3s;
-    }
-
-    .value-card:hover {
-      border-color: #111111;
-      transform: translateY(-5px);
-      box-shadow: 0 12px 30px rgba(0,0,0,0.06);
-    }
-
-    .value-icon {
-      width: 55px;
-      height: 55px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #111111;
-      color: white;
-      border-radius: 50%;
-      font-size: 25px;
-      margin-bottom: 25px;
-    }
-
-    .value-card h2 {
-      font-size: 25px;
-      margin-bottom: 15px;
-    }
-
-    .value-card p {
-      color: #666666;
-      font-size: 14px;
-    }
-
-    .principles {
-      background: #111111;
-      color: #ffffff;
-      padding: 70px 7%;
-      text-align: center;
-    }
-
-    .principles h2 {
-      font-size: 30px;
-      margin-bottom: 15px;
-    }
-
-    .principles p {
-      color: #cccccc;
-      max-width: 650px;
-      margin: auto;
-    }
-
-    footer {
-      padding: 25px 7%;
-      text-align: center;
-      background: #ffffff;
-      color: #777777;
-      border-top: 1px solid #eeeeee;
-      font-size: 12px;
-    }
-
-    @media (max-width: 650px) {
-      header {
-        flex-direction: column;
-        gap: 15px;
-      }
-
-      nav a {
-        margin: 0 9px;
-        font-size: 13px;
-      }
-
-      .values {
-        grid-template-columns: 1fr;
-      }
-
-      .about-hero {
-        padding: 70px 6%;
-      }
-
-      .value-card {
-        padding: 28px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <header>
-    <div class="brand">✦ INTELLISOFT INFRA</div>
+<header>
+  <a href="index.html" class="brand">
+    <div class="logo">✦</div>
+    <strong>Intellisoft Infra</strong>
+  </a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About Us</a>
+    <a href="services.html">Services</a>
+    <a href="solutions.html">Solution</a>
+    <a href="support.html">Support</a>
+    <a href="contact.html" class="nav-contact">Contact Us</a>
+  </nav>
+</header>
 
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html" class="active">About</a>
-    </nav>
-  </header>
-
-  <section class="about-hero">
-    <span class="eyebrow">ABOUT INTELLISOFT INFRA</span>
-
-    <h1>Technology with<br><span>Purpose & Vision.</span></h1>
-
+<main>
+  <section class="page-hero">
+    <span class="eyebrow">WHO WE ARE</span>
+    <h1>Building a Smarter <span>Digital Future.</span></h1>
     <p>
-      Empowering businesses through intelligent technology.
-      We believe in creating solutions that simplify challenges,
-      inspire innovation, and support a smarter digital future.
+      Intellisoft Infra is committed to helping businesses
+      navigate the evolving digital landscape through
+      intelligent, reliable and scalable technology.
     </p>
   </section>
 
-  <main class="container">
+  <section class="section about-section">
+    <div class="section-container">
 
-    <section class="intro">
-      <h2>Who We Are</h2>
+      <div class="about-content">
 
-      <p>
-        Intellisoft Infra is a technology-focused business
-        committed to helping organizations navigate the
-        evolving digital landscape. We believe the right
-        technology can transform ideas into meaningful
-        opportunities and help businesses move forward.
-      </p>
-    </section>
+        <div class="about-visual">
+          <div class="visual-grid"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
 
-    <section class="values">
+          <div class="visual-center">
+            <div class="center-symbol">✦</div>
+            <small>INTELLIGENCE</small>
+          </div>
 
-      <div class="value-card">
-        <div class="value-icon">◎</div>
-        <h2>Our Mission</h2>
+          <div class="visual-node node-one">AI</div>
+          <div class="visual-node node-two">IT</div>
+          <div class="visual-node node-three">∞</div>
+          <div class="visual-node node-four">+</div>
 
-        <p>
-          To empower businesses through intelligent, reliable,
-          and scalable technology solutions. We aim to simplify
-          complexity, solve real-world challenges, and help
-          organizations achieve more through innovation.
-        </p>
+          <div class="visual-caption">
+            <span>IDEAS</span>
+            <span class="caption-line"></span>
+            <span>INNOVATION</span>
+          </div>
+        </div>
+
+        <div class="about-details">
+
+          <div class="about-card">
+            <div class="card-top">
+              <span class="card-number">01 / OUR PURPOSE</span>
+              <span class="card-icon">◎</span>
+            </div>
+            <h2>Our Mission</h2>
+            <p>
+              To empower businesses through intelligent,
+              reliable and scalable technology solutions.
+              We aim to simplify complexity, solve real-world
+              challenges and help organizations achieve more
+              through innovation.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <div class="card-top">
+              <span class="card-number">02 / OUR FUTURE</span>
+              <span class="card-icon">◈</span>
+            </div>
+            <h2>Our Vision</h2>
+            <p>
+              To build a future where technology creates
+              meaningful opportunities for every business.
+              We aspire to be a trusted technology partner
+              driving digital progress and sustainable growth.
+            </p>
+          </div>
+
+        </div>
       </div>
 
-      <div class="value-card">
-        <div class="value-icon">◈</div>
-        <h2>Our Vision</h2>
-
-        <p>
-          To build a future where technology creates meaningful
-          opportunities for every business. We aspire to be a
-          trusted technology partner driving digital progress,
-          sustainable growth, and a smarter connected world.
-        </p>
+      <div class="about-bottom">
+        <span>THINK SMARTER.</span>
+        <span>BUILD BETTER.</span>
+        <span>MOVE FORWARD.</span>
       </div>
 
-    </section>
-
-  </main>
-
-  <section class="principles">
-    <h2>Think Smarter. Build Better. Move Forward.</h2>
-    <p>
-      We see technology as a foundation for progress —
-      connecting ideas, people, and possibilities.
-    </p>
+    </div>
   </section>
+</main>
 
-  <footer>
-    © 2026 Intellisoft Infra. All Rights Reserved.
-  </footer>
+<!-- Add the shared footer here -->
 
 </body>
 </html>
