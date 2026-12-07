@@ -6,23 +6,36 @@
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Get in touch with Intellisoft Infra for technology services, project enquiries and general questions.">
   <title>Contact Us | Intellisoft Infra</title>
+  <link rel="canonical" href="https://intellisoftinfra.com/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Intellisoft Infra">
+  <meta property="og:title" content="Contact Us | Intellisoft Infra">
+  <meta property="og:description" content="Get in touch with Intellisoft Infra for technology services, project enquiries and general questions.">
+  <meta property="og:url" content="https://intellisoftinfra.com/contact.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
 <header>
-  <a href="index.html" class="brand"><div class="logo">✦</div><strong>Intellisoft Infra</strong></a>
-  <nav aria-label="Main navigation">
-    <a href="index.html">Home</a>
-    <a href="about.html">About Us</a>
-    <a href="services.html">Services</a>
-    <a href="solutions.html">Solution</a>
-    <a href="it-infrastructure.html">IT Infrastructure</a>
-    <a href="contact.html" class="nav-contact active" aria-current="page">Contact Us</a>
+  <a href="index.html" class="brand" aria-label="Intellisoft Infra home">
+    <div class="logo" aria-hidden="true">✦</div>
+    <strong>Intellisoft Infra</strong>
+  </a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+  <nav id="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="solutions.html">Solution</a>
+      <a href="it-infrastructure.html">IT Infrastructure</a>
+      <a href="contact.html" class="nav-contact active" aria-current="page">Contact Us</a>
   </nav>
 </header>
 
-<main>
+<main id="main">
   <section class="page-hero">
     <span class="eyebrow">GET IN TOUCH</span>
     <h1>Let's Start a <span>Conversation.</span></h1>
@@ -36,7 +49,7 @@
     <div class="contact-layout">
 
       <div class="contact-panel">
-        <span class="eyebrow" style="color:#bbb;">CONTACT INFORMATION</span>
+        <span class="eyebrow">CONTACT INFORMATION</span>
         <h2>We'd Love to Hear From You.</h2>
         <p>
           Tell us a little about what you're looking for.
@@ -56,21 +69,25 @@
 
       <div class="contact-form-panel">
         <h2>Send Us a Message</h2>
-        <p style="color:#666;font-size:14px;line-height:1.7;">
+        <p class="form-intro">
           Complete the form below and tell us how we can help.
         </p>
 
         <form id="contactForm">
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
           <label for="name">Full Name</label>
-          <input type="text" id="name" name="name"
+          <input type="text" id="name" name="name" autocomplete="name"
                  placeholder="Enter your full name" required>
 
           <label for="email">Email Address</label>
-          <input type="email" id="email" name="email"
+          <input type="email" id="email" name="email" autocomplete="email"
                  placeholder="Enter your email address" required>
 
           <label for="phone">Phone Number (Optional)</label>
-          <input type="tel" id="phone" name="phone"
+          <input type="tel" id="phone" name="phone" autocomplete="tel"
                  placeholder="Enter your phone number">
 
           <label for="subject">Subject</label>
@@ -88,9 +105,8 @@
           <textarea id="message" name="message"
                     placeholder="Tell us how we can help..." required></textarea>
 
-          <label style="display:flex;align-items:flex-start;gap:9px;font-weight:400;">
-            <input type="checkbox" id="consent" required
-                   style="width:auto;margin-top:3px;">
+          <label class="consent-label">
+            <input type="checkbox" id="consent" name="consent" required>
             <span>
               I agree that Intellisoft Infra may use the information
               I provide to respond to my enquiry. Please see the
@@ -100,8 +116,7 @@
 
           <button type="submit">Send Message</button>
 
-          <p id="formMessage" role="status"
-             style="font-size:13px;margin-top:15px;"></p>
+          <p id="formMessage" class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
 
@@ -111,35 +126,36 @@
 
 <footer class="site-footer">
   <div class="footer-content">
-    <div class="footer-brand"><strong>Intellisoft Infra</strong><p>Empowering Businesses Through Intelligent Technology.</p></div>
-    <div><strong>Explore</strong><div class="footer-links">
-      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a>
-      <a href="solutions.html">Solution</a><a href="it-infrastructure.html">IT Infrastructure</a><a href="contact.html">Contact Us</a>
-    </div></div>
-    <div><strong>Legal</strong><div class="footer-links">
-      <a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a href="cookie-policy.html">Cookie Policy</a>
-    </div></div>
+    <div class="footer-brand">
+      <strong>Intellisoft Infra</strong>
+      <p>Empowering Businesses Through Intelligent Technology.</p>
+    </div>
+    <div>
+      <strong>Explore</strong>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="solutions.html">Solution</a>
+        <a href="it-infrastructure.html">IT Infrastructure</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div>
+      <strong>Legal</strong>
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="cookie-policy.html">Cookie Policy</a>
+      </div>
+    </div>
   </div>
   <div class="footer-bottom">
-    <span>© <span class="current-year"></span> Intellisoft Infra. All rights reserved.</span>
+    <span>© <span class="current-year">2026</span> Intellisoft Infra. All rights reserved.</span>
     <span>Empowering Businesses Through Intelligent Technology.</span>
   </div>
 </footer>
 
-<script>
-  document.querySelectorAll(".current-year").forEach(el => {
-    el.textContent = new Date().getFullYear();
-  });
-
-  document.getElementById("contactForm").addEventListener("submit", function(event) {
-    event.preventDefault();
-
-    document.getElementById("formMessage").textContent =
-      "The form is ready, but submission storage has not been connected yet. Please email contact@intellisoftinfra.com.";
-
-    this.reset();
-  });
-</script>
-
+<script src="script.js"></script>
 </body>
 </html>
