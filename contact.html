@@ -2,354 +2,144 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FFFFFF">
-  <meta name="description" content="Contact Intellisoft Infra for technology, software, cloud and IT infrastructure solutions.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Get in touch with Intellisoft Infra for technology services, project enquiries and general questions.">
   <title>Contact Us | Intellisoft Infra</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #FFFFFF;
-      color: #000000;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    header {
-      padding: 25px 8%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid #EEEEEE;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: #000000;
-    }
-
-    .logo {
-      width: 42px;
-      height: 42px;
-      background: #000000;
-      color: #FFFFFF;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      font-size: 22px;
-    }
-
-    .brand strong {
-      font-size: 19px;
-    }
-
-    nav a {
-      color: #000000;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: bold;
-      margin-left: 24px;
-    }
-
-    nav a:hover {
-      color: #555555;
-    }
-
-    main {
-      flex: 1;
-      padding: 65px 8%;
-    }
-
-    .intro {
-      text-align: center;
-      margin-bottom: 50px;
-    }
-
-    .intro .eyebrow {
-      color: #555555;
-      font-size: 13px;
-      font-weight: bold;
-      letter-spacing: 2px;
-    }
-
-    h1 {
-      font-size: clamp(38px, 5vw, 58px);
-      margin: 18px 0;
-    }
-
-    .intro p {
-      color: #666666;
-      font-size: 16px;
-      line-height: 1.8;
-      max-width: 600px;
-      margin: auto;
-    }
-
-    .contact-container {
-      max-width: 1050px;
-      margin: auto;
-      display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
-      gap: 35px;
-    }
-
-    .contact-info {
-      background: #000000;
-      color: #FFFFFF;
-      padding: 40px;
-      border-radius: 14px;
-    }
-
-    .contact-info h2 {
-      font-size: 27px;
-      margin-top: 0;
-    }
-
-    .contact-info > p {
-      color: #CCCCCC;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 35px;
-    }
-
-    .info-item {
-      margin: 27px 0;
-    }
-
-    .info-item .icon {
-      color: #FFFFFF;
-      font-size: 20px;
-      margin-bottom: 9px;
-    }
-
-    .info-item strong {
-      display: block;
-      margin-bottom: 7px;
-    }
-
-    .info-item span {
-      color: #CCCCCC;
-      font-size: 14px;
-      line-height: 1.6;
-    }
-
-    .contact-form {
-      padding: 35px;
-      border: 1px solid #E5E5E5;
-      border-radius: 14px;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.04);
-    }
-
-    .contact-form h2 {
-      margin-top: 0;
-      font-size: 25px;
-    }
-
-    .contact-form > p {
-      color: #666666;
-      font-size: 14px;
-      margin-bottom: 25px;
-    }
-
-    .form-group {
-      margin-bottom: 19px;
-    }
-
-    label {
-      display: block;
-      font-size: 13px;
-      font-weight: bold;
-      margin-bottom: 8px;
-    }
-
-    input, textarea {
-      width: 100%;
-      padding: 14px;
-      border: 1px solid #DDDDDD;
-      border-radius: 7px;
-      font-family: Arial, sans-serif;
-      font-size: 14px;
-      outline: none;
-      background: #FAFAFA;
-    }
-
-    input:focus, textarea:focus {
-      border-color: #000000;
-      background: #FFFFFF;
-    }
-
-    textarea {
-      min-height: 125px;
-      resize: vertical;
-    }
-
-    button {
-      width: 100%;
-      padding: 15px;
-      border: none;
-      border-radius: 7px;
-      background: #000000;
-      color: #FFFFFF;
-      font-size: 14px;
-      font-weight: bold;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-
-    button:hover {
-      background: #333333;
-    }
-
-    footer {
-      background: #000000;
-      color: #FFFFFF;
-      text-align: center;
-      padding: 24px;
-      font-size: 12px;
-    }
-
-    @media (max-width: 750px) {
-      header {
-        padding: 20px 6%;
-      }
-
-      nav a {
-        margin-left: 12px;
-        font-size: 12px;
-      }
-
-      main {
-        padding: 45px 6%;
-      }
-
-      .contact-container {
-        grid-template-columns: 1fr;
-      }
-
-      .contact-info, .contact-form {
-        padding: 28px;
-      }
-    }
-
-    @media (max-width: 400px) {
-      .brand strong {
-        font-size: 15px;
-      }
-
-      nav a {
-        margin-left: 8px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <header>
-    <a href="index.html" class="brand">
-      <div class="logo">✦</div>
-      <strong>IntelliSoft Infra</strong>
-    </a>
+<header>
+  <a href="index.html" class="brand"><div class="logo">✦</div><strong>Intellisoft Infra</strong></a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html">Services</a>
+    <a href="solutions.html">Solution</a>
+    <a href="support.html">Support</a>
+    <a href="contact.html" class="nav-contact active" aria-current="page">Contact Us</a>
+  </nav>
+</header>
 
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="contact.html">Contact Us</a>
-    </nav>
-  </header>
+<main>
+  <section class="page-hero">
+    <span class="eyebrow">GET IN TOUCH</span>
+    <h1>Let's Start a <span>Conversation.</span></h1>
+    <p>
+      Have a question, a project in mind or need help with a
+      technology requirement? We'd be glad to hear from you.
+    </p>
+  </section>
 
-  <main>
+  <section class="content-section">
+    <div class="contact-layout">
 
-    <section class="intro">
-      <div class="eyebrow">LET'S CONNECT</div>
-      <h1>Contact Us<span style="color:#555555;">.</span></h1>
-      <p>
-        Have a project in mind or looking for the right technology partner?
-        We'd love to hear from you. Let's build something great together.
-      </p>
-    </section>
-
-    <section class="contact-container">
-
-      <div class="contact-info">
-        <h2>Get in Touch</h2>
-
+      <div class="contact-panel">
+        <span class="eyebrow" style="color:#bbb;">CONTACT INFORMATION</span>
+        <h2>We'd Love to Hear From You.</h2>
         <p>
-          Connect with our team to discuss your technology requirements,
-          business ideas and digital transformation goals.
+          Tell us a little about what you're looking for.
+          Reach out to discuss your requirements or ask a question.
         </p>
 
-        <div class="info-item">
-          <div class="icon">✉</div>
-          <strong>Email Us</strong>
-          <span>contact@intellisoftinfra.com</span>
-        </div>
+        <p><strong>Email</strong><br>
+          <a href="mailto:contact@intellisoftinfra.com">
+            contact@intellisoftinfra.com
+          </a>
+        </p>
 
-        <div class="info-item">
-          <div class="icon">☎</div>
-          <strong>Call Us</strong>
-          <span>+91-1234567890</span>
-        </div>
+        <p>
+          We aim to respond to enquiries as soon as reasonably possible.
+        </p>
       </div>
 
-      <div class="contact-form">
+      <div class="contact-form-panel">
         <h2>Send Us a Message</h2>
-        <p>Fill out the form below and tell us how we can help.</p>
+        <p style="color:#666;font-size:14px;line-height:1.7;">
+          Complete the form below and tell us how we can help.
+        </p>
 
         <form id="contactForm">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name"
+                 placeholder="Enter your full name" required>
 
-          <div class="form-group">
-            <label for="name">Full Name *</label>
-            <input type="text" id="name" name="name"
-              placeholder="Enter your full name" required>
-          </div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email"
+                 placeholder="Enter your email address" required>
 
-          <div class="form-group">
-            <label for="email">Email Address *</label>
-            <input type="email" id="email" name="email"
-              placeholder="Enter your email address" required>
-          </div>
+          <label for="phone">Phone Number (Optional)</label>
+          <input type="tel" id="phone" name="phone"
+                 placeholder="Enter your phone number">
 
-          <div class="form-group">
-            <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" name="phone"
-              placeholder="Enter your phone number">
-          </div>
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject" required>
+            <option value="">Select an enquiry type</option>
+            <option value="General Enquiry">General Enquiry</option>
+            <option value="Services">Services</option>
+            <option value="Project Enquiry">Project Enquiry</option>
+            <option value="Technical Support">Technical Support</option>
+            <option value="Partnership">Partnership</option>
+            <option value="Other">Other</option>
+          </select>
 
-          <div class="form-group">
-            <label for="subject">Subject *</label>
-            <input type="text" id="subject" name="subject"
-              placeholder="What is this regarding?" required>
-          </div>
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message"
+                    placeholder="Tell us how we can help..." required></textarea>
 
-          <div class="form-group">
-            <label for="message">Your Message *</label>
-            <textarea id="message" name="message"
-              placeholder="Tell us about your requirements..."
-              required></textarea>
-          </div>
+          <label style="display:flex;align-items:flex-start;gap:9px;font-weight:400;">
+            <input type="checkbox" id="consent" required
+                   style="width:auto;margin-top:3px;">
+            <span>
+              I agree that Intellisoft Infra may use the information
+              I provide to respond to my enquiry. Please see the
+              <a href="privacy-policy.html">Privacy Policy</a>.
+            </span>
+          </label>
 
-          <button type="submit">Send Message →</button>
+          <button type="submit">Send Message</button>
 
+          <p id="formMessage" role="status"
+             style="font-size:13px;margin-top:15px;"></p>
         </form>
       </div>
 
-    </section>
+    </div>
+  </section>
+</main>
 
-  </main>
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand"><strong>Intellisoft Infra</strong><p>Empowering Businesses Through Intelligent Technology.</p></div>
+    <div><strong>Explore</strong><div class="footer-links">
+      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a>
+      <a href="solutions.html">Solution</a><a href="support.html">Support</a><a href="contact.html">Contact Us</a>
+    </div></div>
+    <div><strong>Legal</strong><div class="footer-links">
+      <a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a href="cookie-policy.html">Cookie Policy</a>
+    </div></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span class="current-year"></span> Intellisoft Infra. All rights reserved.</span>
+    <span>Empowering Businesses Through Intelligent Technology.</span>
+  </div>
+</footer>
 
-  <footer>
-    © 2026 IntelliSoft Infra. All rights reserved.
-  </footer>
+<script>
+  document.querySelectorAll(".current-year").forEach(el => {
+    el.textContent = new Date().getFullYear();
+  });
+
+  document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("formMessage").textContent =
+      "The form is ready, but submission storage has not been connected yet. Please email contact@intellisoftinfra.com.";
+
+    this.reset();
+  });
+</script>
 
 </body>
 </html>
