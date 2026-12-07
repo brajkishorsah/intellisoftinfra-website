@@ -2,1071 +2,138 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FFFFFF">
-
-  <meta name="description" content="IntelliSoft Infra empowers businesses through intelligent technology, software development, cloud solutions and IT infrastructure services.">
-
-  <title>IntelliSoft Infra | Empowering Businesses Through Intelligent Technology</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #FFFFFF;
-      color: #000000;
-      line-height: 1.7;
-    }
-
-    /* NAVIGATION */
-
-    header {
-      padding: 20px 8%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: rgba(255,255,255,0.96);
-      border-bottom: 1px solid #EEEEEE;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: #000000;
-    }
-
-    .logo {
-      width: 42px;
-      height: 42px;
-      background: #000000;
-      color: #FFFFFF;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      font-size: 22px;
-    }
-
-    .brand strong {
-      font-size: 19px;
-      letter-spacing: 0.3px;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    nav a {
-      color: #222222;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: bold;
-      transition: 0.2s;
-    }
-
-    nav a:hover {
-      color: #888888;
-    }
-
-    .nav-contact {
-      background: #000000;
-      color: #FFFFFF !important;
-      padding: 10px 18px;
-      border-radius: 6px;
-    }
-
-    .nav-contact:hover {
-      background: #333333;
-    }
-
-    /* HOME SECTION */
-
-    .home {
-      min-height: 650px;
-      padding: 90px 8%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 50% 45%,
-        #F2F2F2 0,
-        #FFFFFF 55%);
-    }
-
-    .home-content {
-      position: relative;
-      z-index: 2;
-    }
-
-    .label {
-      display: inline-block;
-      border: 1px solid #000000;
-      border-radius: 30px;
-      padding: 9px 18px;
-      font-size: 11px;
-      letter-spacing: 2px;
-      font-weight: bold;
-    }
-
-    .home h1 {
-      max-width: 900px;
-      font-size: clamp(40px, 6vw, 72px);
-      line-height: 1.12;
-      letter-spacing: -2px;
-      margin: 30px auto 20px;
-    }
-
-    .home h1 span {
-      color: #888888;
-    }
-
-    .home p {
-      max-width: 650px;
-      margin: auto;
-      color: #666666;
-      font-size: 17px;
-      line-height: 1.9;
-    }
-
-    .home-button {
-      display: inline-block;
-      margin-top: 30px;
-      padding: 14px 25px;
-      background: #000000;
-      color: #FFFFFF;
-      text-decoration: none;
-      border-radius: 6px;
-      font-size: 13px;
-      font-weight: bold;
-      transition: 0.2s;
-    }
-
-    .home-button:hover {
-      background: #333333;
-      transform: translateY(-2px);
-    }
-
-    .services {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin: 45px auto 0;
-      max-width: 850px;
-    }
-
-    .services span {
-      background: #FFFFFF;
-      border: 1px solid #DDDDDD;
-      color: #222222;
-      padding: 12px 17px;
-      border-radius: 8px;
-      font-size: 12px;
-      transition: 0.2s;
-    }
-
-    .services span:hover {
-      background: #000000;
-      color: #FFFFFF;
-      border-color: #000000;
-    }
-
-    /* COMMON SECTION STYLES */
-
-    .section {
-      padding: 100px 8%;
-    }
-
-    .section-container {
-      max-width: 1150px;
-      margin: auto;
-    }
-
-    .eyebrow {
-      color: #777777;
-      font-size: 11px;
-      font-weight: bold;
-      letter-spacing: 3px;
-    }
-
-    .section-heading {
-      font-size: clamp(34px, 5vw, 52px);
-      line-height: 1.15;
-      letter-spacing: -1.5px;
-      margin: 16px 0;
-    }
-
-    .section-heading span {
-      color: #888888;
-    }
-
-    .section-description {
-      color: #666666;
-      font-size: 15px;
-      line-height: 1.9;
-      max-width: 650px;
-    }
-
-    /* ABOUT SECTION */
-
-    .about-section {
-      background: #F8F8F8;
-    }
-
-    .about-intro {
-      max-width: 750px;
-      margin-bottom: 60px;
-    }
-
-    .about-content {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 55px;
-      align-items: center;
-    }
-
-    /* CREATIVE TECHNOLOGY GRAPHIC */
-
-    .about-visual {
-      min-height: 440px;
-      position: relative;
-      background: #111111;
-      border-radius: 12px;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .visual-grid {
-      position: absolute;
-      inset: 0;
-      opacity: 0.13;
-      background-image:
-        linear-gradient(#FFFFFF 1px, transparent 1px),
-        linear-gradient(90deg, #FFFFFF 1px, transparent 1px);
-      background-size: 35px 35px;
-    }
-
-    .orbit {
-      position: absolute;
-      border: 1px solid rgba(255,255,255,0.25);
-      border-radius: 50%;
-    }
-
-    .orbit-one {
-      width: 310px;
-      height: 310px;
-    }
-
-    .orbit-two {
-      width: 235px;
-      height: 235px;
-      border-style: dashed;
-      animation: rotateOrbit 35s linear infinite;
-    }
-
-    .orbit-three {
-      width: 155px;
-      height: 155px;
-      border-color: rgba(255,255,255,0.5);
-    }
-
-    .visual-center {
-      width: 110px;
-      height: 110px;
-      background: #FFFFFF;
-      color: #111111;
-      border-radius: 50%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      z-index: 2;
-      box-shadow: 0 0 45px rgba(255,255,255,0.15);
-    }
-
-    .center-symbol {
-      font-size: 36px;
-      line-height: 1;
-    }
-
-    .visual-center small {
-      font-size: 7px;
-      font-weight: bold;
-      letter-spacing: 1px;
-      margin-top: 8px;
-    }
-
-    .visual-node {
-      position: absolute;
-      width: 44px;
-      height: 44px;
-      border: 1px solid rgba(255,255,255,0.6);
-      background: #222222;
-      color: #FFFFFF;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      font-size: 12px;
-      font-weight: bold;
-      z-index: 3;
-    }
-
-    .node-one {
-      top: 15%;
-      left: 48%;
-    }
-
-    .node-two {
-      bottom: 20%;
-      left: 17%;
-    }
-
-    .node-three {
-      top: 45%;
-      right: 12%;
-    }
-
-    .node-four {
-      bottom: 16%;
-      right: 27%;
-    }
-
-    .visual-caption {
-      position: absolute;
-      bottom: 25px;
-      left: 25px;
-      right: 25px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      color: #FFFFFF;
-      font-size: 9px;
-      letter-spacing: 2px;
-      font-weight: bold;
-    }
-
-    .caption-line {
-      flex: 1;
-      height: 1px;
-      background: rgba(255,255,255,0.4);
-    }
-
-    /* MISSION AND VISION */
-
-    .about-details {
-      display: flex;
-      flex-direction: column;
-      gap: 22px;
-    }
-
-    .about-card {
-      padding: 30px;
-      background: #FFFFFF;
-      border: 1px solid #E5E5E5;
-      border-radius: 9px;
-      transition: 0.3s;
-    }
-
-    .about-card:hover {
-      border-color: #111111;
-      transform: translateY(-4px);
-      box-shadow: 0 12px 30px rgba(0,0,0,0.06);
-    }
-
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 18px;
-    }
-
-    .card-number {
-      font-size: 11px;
-      color: #999999;
-      letter-spacing: 2px;
-      font-weight: bold;
-    }
-
-    .card-icon {
-      width: 42px;
-      height: 42px;
-      border: 1px solid #DDDDDD;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      font-size: 22px;
-    }
-
-    .about-card h3 {
-      font-size: 24px;
-      margin: 0 0 12px;
-    }
-
-    .about-card p {
-      color: #666666;
-      font-size: 14px;
-      line-height: 1.9;
-      margin: 0;
-    }
-
-    .about-bottom {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 15px;
-      border-top: 1px solid #E0E0E0;
-      margin-top: 60px;
-      padding-top: 25px;
-    }
-
-    .about-bottom span {
-      color: #777777;
-      font-size: 10px;
-      letter-spacing: 2px;
-      font-weight: bold;
-    }
-
-    @keyframes rotateOrbit {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-
-    /* CONTACT SECTION */
-
-    .contact-section {
-      background: #FFFFFF;
-    }
-
-    .contact-intro {
-      text-align: center;
-      margin-bottom: 55px;
-    }
-
-    .contact-intro .section-description {
-      margin: auto;
-    }
-
-    .contact-container {
-      max-width: 1050px;
-      margin: auto;
-      display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
-      gap: 35px;
-    }
-
-    .contact-info {
-      background: #000000;
-      color: #FFFFFF;
-      padding: 40px;
-      border-radius: 12px;
-    }
-
-    .contact-info h2 {
-      font-size: 27px;
-      margin-top: 0;
-    }
-
-    .contact-info > p {
-      color: #CCCCCC;
-      line-height: 1.8;
-      font-size: 14px;
-      margin-bottom: 35px;
-    }
-
-    .info-item {
-      margin: 27px 0;
-    }
-
-    .info-item .icon {
-      color: #FFFFFF;
-      font-size: 20px;
-      margin-bottom: 8px;
-    }
-
-    .info-item strong {
-      display: block;
-      margin-bottom: 6px;
-    }
-
-    .info-item span,
-    .info-item a {
-      color: #CCCCCC;
-      font-size: 14px;
-      line-height: 1.6;
-      text-decoration: none;
-    }
-
-    .info-item a:hover {
-      color: #FFFFFF;
-    }
-
-    .contact-form {
-      padding: 35px;
-      border: 1px solid #E5E5E5;
-      border-radius: 12px;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.04);
-    }
-
-    .contact-form h2 {
-      margin-top: 0;
-      font-size: 25px;
-    }
-
-    .contact-form > p {
-      color: #666666;
-      font-size: 14px;
-      margin-bottom: 25px;
-    }
-
-    .form-group {
-      margin-bottom: 19px;
-    }
-
-    label {
-      display: block;
-      font-size: 13px;
-      font-weight: bold;
-      margin-bottom: 8px;
-    }
-
-    input,
-    textarea {
-      width: 100%;
-      padding: 14px;
-      border: 1px solid #DDDDDD;
-      border-radius: 7px;
-      font-family: Arial, sans-serif;
-      font-size: 14px;
-      outline: none;
-      background: #FAFAFA;
-    }
-
-    input:focus,
-    textarea:focus {
-      border-color: #000000;
-      background: #FFFFFF;
-    }
-
-    textarea {
-      min-height: 125px;
-      resize: vertical;
-    }
-
-    .submit-button {
-      width: 100%;
-      padding: 15px;
-      border: none;
-      border-radius: 7px;
-      background: #000000;
-      color: #FFFFFF;
-      font-size: 14px;
-      font-weight: bold;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-
-    .submit-button:hover {
-      background: #333333;
-    }
-
-    /* FOOTER */
-
-    footer {
-      background: #000000;
-      color: #FFFFFF;
-      padding: 35px 8%;
-      text-align: center;
-      font-size: 12px;
-    }
-
-    footer p {
-      color: #BBBBBB;
-      margin: 5px 0;
-    }
-
-    footer a {
-      color: #FFFFFF;
-      text-decoration: none;
-    }
-
-    /* RESPONSIVE DESIGN */
-
-    @media (max-width: 800px) {
-      header {
-        padding: 18px 5%;
-      }
-
-      nav {
-        gap: 15px;
-      }
-
-      nav a {
-        font-size: 12px;
-      }
-
-      .section {
-        padding: 75px 6%;
-      }
-
-      .about-content {
-        grid-template-columns: 1fr;
-        gap: 35px;
-      }
-
-      .about-visual {
-        min-height: 380px;
-      }
-
-      .contact-container {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 520px) {
-      header {
-        flex-wrap: wrap;
-        gap: 15px;
-      }
-
-      .brand strong {
-        font-size: 16px;
-      }
-
-      nav {
-        width: 100%;
-        justify-content: space-between;
-        gap: 10px;
-      }
-
-      nav a {
-        margin: 0;
-        font-size: 12px;
-      }
-
-      .nav-contact {
-        padding: 8px 11px;
-      }
-
-      .home {
-        min-height: auto;
-        padding: 80px 6%;
-      }
-
-      .home h1 {
-        letter-spacing: -1px;
-      }
-
-      .home p {
-        font-size: 15px;
-      }
-
-      .services {
-        gap: 9px;
-      }
-
-      .services span {
-        padding: 10px 12px;
-        font-size: 11px;
-      }
-
-      .about-visual {
-        min-height: 330px;
-      }
-
-      .orbit-one {
-        width: 260px;
-        height: 260px;
-      }
-
-      .orbit-two {
-        width: 195px;
-        height: 195px;
-      }
-
-      .orbit-three {
-        width: 130px;
-        height: 130px;
-      }
-
-      .about-card,
-      .contact-info,
-      .contact-form {
-        padding: 25px;
-      }
-
-      .about-bottom {
-        gap: 15px;
-      }
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Intellisoft Infra empowers businesses through intelligent technology, IT services and scalable digital solutions.">
+  <title>Intellisoft Infra | Empowering Businesses Through Intelligent Technology</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <!-- NAVIGATION -->
-
-  <header>
-    <a href="#home" class="brand">
-      <div class="logo" aria-hidden="true">✦</div>
-      <strong>IntelliSoft Infra</strong>
-    </a>
-
-    <nav aria-label="Main navigation">
-      <a href="#home">Home</a>
-      <a href="#about">About Us</a>
-      <a href="#contact" class="nav-contact">Contact Us</a>
-    </nav>
-  </header>
-
-  <!-- HOME SECTION -->
-
-  <main>
-
-    <section class="home" id="home">
-
-      <div class="home-content">
-
-        <span class="label">COMING SOON</span>
-
-        <h1>
-          Technology That Moves
-          <span>Businesses Forward.</span>
-        </h1>
-
-        <p>
-          We are building something exciting.
-          Intelligent, scalable and reliable technology
-          solutions for tomorrow's businesses.
-        </p>
-
-        <a href="#about" class="home-button">
-          Discover Our Company →
-        </a>
-
-        <h2>Launching Soon</h2>
-
-        <div class="services">
-          <span>Software Development</span>
-          <span>Cloud Solutions</span>
-          <span>IT Infrastructure</span>
-          <span>Cybersecurity</span>
-          <span>AI &amp; Automation</span>
-          <span>Digital Transformation</span>
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- ABOUT SECTION -->
-
-    <section class="section about-section" id="about">
-
-      <div class="section-container">
-
-        <div class="about-intro">
-          <span class="eyebrow">WHO WE ARE</span>
-
-          <h2 class="section-heading">
-            Building a Smarter
-            <span>Digital Future.</span>
-          </h2>
-
-          <p class="section-description">
-            IntelliSoft Infra is a technology-focused business
-            committed to helping organizations navigate the
-            evolving digital landscape. We believe technology
-            should do more than support businesses — it should
-            empower them to grow, innovate and move forward
-            with confidence.
-          </p>
-        </div>
-
-        <div class="about-content">
-
-          <!-- CREATIVE TECHNOLOGY GRAPHIC -->
-
-          <div class="about-visual">
-
-            <div class="visual-grid"></div>
-
-            <div class="orbit orbit-one"></div>
-            <div class="orbit orbit-two"></div>
-            <div class="orbit orbit-three"></div>
-
-            <div class="visual-center">
-              <div class="center-symbol">✦</div>
-              <small>INTELLIGENCE</small>
-            </div>
-
-            <div class="visual-node node-one">AI</div>
-            <div class="visual-node node-two">IT</div>
-            <div class="visual-node node-three">∞</div>
-            <div class="visual-node node-four">+</div>
-
-            <div class="visual-caption">
-              <span>IDEAS</span>
-              <span class="caption-line"></span>
-              <span>INNOVATION</span>
-            </div>
-
-          </div>
-
-          <!-- MISSION AND VISION -->
-
-          <div class="about-details">
-
-            <div class="about-card">
-
-              <div class="card-top">
-                <span class="card-number">01 / OUR PURPOSE</span>
-                <span class="card-icon">◎</span>
-              </div>
-
-              <h3>Our Mission</h3>
-
-              <p>
-                To empower businesses through intelligent,
-                reliable and scalable technology solutions.
-                We aim to simplify complexity, solve real-world
-                challenges and help organizations achieve more
-                through innovation.
-              </p>
-
-            </div>
-
-            <div class="about-card">
-
-              <div class="card-top">
-                <span class="card-number">02 / OUR FUTURE</span>
-                <span class="card-icon">◈</span>
-              </div>
-
-              <h3>Our Vision</h3>
-
-              <p>
-                To build a future where technology creates
-                meaningful opportunities for every business.
-                We aspire to be a trusted technology partner
-                driving digital progress, sustainable growth
-                and a smarter connected world.
-              </p>
-
-            </div>
-
-          </div>
-
-        </div>
-
-        <div class="about-bottom">
-          <span>THINK SMARTER.</span>
-          <span>BUILD BETTER.</span>
-          <span>MOVE FORWARD.</span>
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- CONTACT SECTION -->
-
-    <section class="section contact-section" id="contact">
-
-      <div class="section-container">
-
-        <div class="contact-intro">
-
-          <span class="eyebrow">LET'S CONNECT</span>
-
-          <h2 class="section-heading">
-            Let's Build Something
-            <span>Great Together.</span>
-          </h2>
-
-          <p class="section-description">
-            Have a project in mind or looking for the right
-            technology partner? We'd love to hear from you.
-            Tell us about your requirements and let's explore
-            the possibilities together.
-          </p>
-
-        </div>
-
-        <div class="contact-container">
-
-          <!-- CONTACT INFORMATION -->
-
-          <div class="contact-info">
-
-            <h2>Get in Touch</h2>
-
-            <p>
-              Connect with our team to discuss your technology
-              requirements, business ideas and digital
-              transformation goals.
-            </p>
-
-            <div class="info-item">
-              <div class="icon">✉</div>
-              <strong>Email Us</strong>
-              <a href="mailto:contact@IntelliSoftinfra.com">
-                contact@IntelliSoftinfra.com
-              </a>
-            </div>
-
-            <div class="info-item">
-              <div class="icon">⌖</div>
-              <strong>Our Approach</strong>
-              <span>
-                Technology-driven solutions.
-                Business-focused thinking.
-              </span>
-            </div>
-
-            <div class="info-item">
-              <div class="icon">✦</div>
-              <strong>Let's Collaborate</strong>
-              <span>
-                Have an idea? Let's turn it into an opportunity.
-              </span>
-            </div>
-
-          </div>
-
-          <!-- CONTACT FORM -->
-
-          <div class="contact-form">
-
-            <h2>Send Us a Message</h2>
-
-            <p>
-              Fill out the form below and tell us how we can help.
-            </p>
-
-            <form id="contactForm">
-
-              <div class="form-group">
-                <label for="name">Full Name *</label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  placeholder="Enter your full name"
-                  required
-                >
-              </div>
-
-              <div class="form-group">
-                <label for="email">Email Address *</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="Enter your email address"
-                  required
-                >
-              </div>
-
-              <div class="form-group">
-                <label for="phone">Phone Number</label>
-                <input
-                  type="tel"
-                  id="phone"
-                  name="phone"
-                  placeholder="Enter your phone number"
-                >
-              </div>
-
-              <div class="form-group">
-                <label for="subject">Subject *</label>
-                <input
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  placeholder="What is this regarding?"
-                  required
-                >
-              </div>
-
-              <div class="form-group">
-                <label for="message">Your Message *</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  placeholder="Tell us about your requirements..."
-                  required
-                ></textarea>
-              </div>
-
-              <button type="submit" class="submit-button">
-                Send Message →
-              </button>
-
-            </form>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-
-  <footer>
-    <strong>IntelliSoft Infra</strong>
-
-    <p>Empowering Businesses Through Intelligent Technology.</p>
-
+<header>
+  <a href="index.html" class="brand">
+    <div class="logo">✦</div>
+    <strong>Intellisoft Infra</strong>
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="active" aria-current="page">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html">Services</a>
+    <a href="solutions.html">Solution</a>
+    <a href="support.html">Support</a>
+    <a href="contact.html" class="nav-contact">Contact Us</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <span class="eyebrow">INTELLIGENT TECHNOLOGY. REAL POSSIBILITIES.</span>
+    <h1>Technology That Moves <span>Businesses Forward.</span></h1>
     <p>
-      © 2026 IntelliSoft Infra. All rights reserved.
+      We help businesses navigate the digital world through
+      thoughtful technology, reliable IT services and scalable
+      solutions designed to support growth.
     </p>
-  </footer>
+    <p style="margin-top:28px;">
+      <a href="about.html" class="nav-contact"
+         style="display:inline-block;padding:14px 25px;background:#111;color:#fff;text-decoration:none;border-radius:6px;">
+        Discover Our Company
+      </a>
+    </p>
+    <p style="margin-top:45px;font-weight:700;letter-spacing:3px;color:#111;">
+      COMING SOON
+    </p>
+  </section>
 
-  <script>
-    // Smooth scrolling for navigation links
-    document.querySelectorAll('a[href^="#"]').forEach(link => {
-      link.addEventListener('click', function(event) {
-        const target = document.querySelector(this.getAttribute('href'));
+  <section class="content-section">
+    <div class="content-container">
+      <div class="content-heading">
+        <span class="eyebrow">WHAT WE DO</span>
+        <h2>Technology for a Changing World.</h2>
+        <p>
+          From software and infrastructure to cloud and automation,
+          we focus on technology that helps businesses work smarter.
+        </p>
+      </div>
 
-        if (target) {
-          event.preventDefault();
-          target.scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-          });
-        }
-      });
-    });
+      <div class="content-grid">
+        <article class="content-card">
+          <span class="card-symbol">⌘</span>
+          <h3>Software Development</h3>
+          <p>Practical software and digital experiences shaped around business needs.</p>
+        </article>
+        <article class="content-card">
+          <span class="card-symbol">☁</span>
+          <h3>Cloud Solutions</h3>
+          <p>Cloud technologies that support flexibility, scalability and efficiency.</p>
+        </article>
+        <article class="content-card">
+          <span class="card-symbol">▦</span>
+          <h3>IT Infrastructure</h3>
+          <p>Technology infrastructure designed to support dependable operations.</p>
+        </article>
+        <article class="content-card">
+          <span class="card-symbol">◇</span>
+          <h3>Cybersecurity</h3>
+          <p>Security-focused technology practices to help protect digital environments.</p>
+        </article>
+        <article class="content-card">
+          <span class="card-symbol">✦</span>
+          <h3>AI & Automation</h3>
+          <p>Explore intelligent tools and automation to simplify everyday workflows.</p>
+        </article>
+        <article class="content-card">
+          <span class="card-symbol">∞</span>
+          <h3>Digital Transformation</h3>
+          <p>Technology-led improvements that help businesses adapt and evolve.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    // Contact form placeholder
-    document.getElementById('contactForm').addEventListener('submit', function(event) {
-      event.preventDefault();
+  <section class="page-cta">
+    <h2>Let's Move Your Business Forward.</h2>
+    <p>Have a project, an idea or a technology challenge? Let's start a conversation.</p>
+    <a href="contact.html">Contact Us</a>
+  </section>
+</main>
 
-      alert('Thank you for contacting IntelliSoft Infra. Please connect the form to your submission service before accepting enquiries.');
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <strong>Intellisoft Infra</strong>
+      <p>Empowering Businesses Through Intelligent Technology.</p>
+    </div>
+    <div>
+      <strong>Explore</strong>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="solutions.html">Solution</a>
+        <a href="support.html">Support</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div>
+      <strong>Legal</strong>
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="cookie-policy.html">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span class="current-year"></span> Intellisoft Infra. All rights reserved.</span>
+    <span>Empowering Businesses Through Intelligent Technology.</span>
+  </div>
+</footer>
 
-    });
-  </script>
-
+<script>
+  document.querySelectorAll(".current-year").forEach(el => {
+    el.textContent = new Date().getFullYear();
+  });
+</script>
 </body>
 </html>
