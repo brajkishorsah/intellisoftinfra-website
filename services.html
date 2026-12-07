@@ -3,70 +3,104 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Explore technology and IT services from Intellisoft Infra, including software development, cloud, infrastructure and automation.">
   <title>Our Services | Intellisoft Infra</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Add shared header here -->
+<header>
+  <a href="index.html" class="brand"><div class="logo">✦</div><strong>Intellisoft Infra</strong></a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html" class="active" aria-current="page">Services</a>
+    <a href="solutions.html">Solution</a>
+    <a href="support.html">Support</a>
+    <a href="contact.html" class="nav-contact">Contact Us</a>
+  </nav>
+</header>
 
 <main>
   <section class="page-hero">
-    <span class="eyebrow">WHAT WE DO</span>
-    <h1>Technology Services for <span>Modern Businesses.</span></h1>
+    <span class="eyebrow">OUR SERVICES</span>
+    <h1>Technology Services for <span>What's Next.</span></h1>
     <p>
-      Technology capabilities designed to help businesses
-      operate efficiently, innovate and grow.
+      We bring together technology expertise and practical thinking
+      to help businesses build, improve and manage their digital
+      capabilities.
     </p>
   </section>
 
-  <section class="section">
-    <div class="section-container">
-      <div class="service-grid">
+  <section class="content-section">
+    <div class="content-container">
+      <div class="content-heading">
+        <h2>How We Can Help</h2>
+        <p>
+          Our service areas cover key technology needs across
+          modern business environments.
+        </p>
+      </div>
 
-        <article class="service-card">
-          <span>01</span>
-          <h2>Software Development</h2>
-          <p>Custom software, web applications and digital platforms designed around business requirements.</p>
+      <div class="content-grid">
+        <article class="content-card">
+          <span class="card-symbol">⌘</span>
+          <h3>Software Development</h3>
+          <p>Custom software, web applications and digital tools designed around business requirements.</p>
         </article>
-
-        <article class="service-card">
-          <span>02</span>
-          <h2>Cloud Solutions</h2>
-          <p>Cloud infrastructure, migration, deployment and optimization services.</p>
+        <article class="content-card">
+          <span class="card-symbol">☁</span>
+          <h3>Cloud Solutions</h3>
+          <p>Cloud planning, deployment, migration and optimisation to support changing workloads.</p>
         </article>
-
-        <article class="service-card">
-          <span>03</span>
-          <h2>IT Infrastructure</h2>
-          <p>Infrastructure planning, implementation, administration and maintenance.</p>
+        <article class="content-card">
+          <span class="card-symbol">▦</span>
+          <h3>IT Infrastructure</h3>
+          <p>Infrastructure planning and technology environments that support business operations.</p>
         </article>
-
-        <article class="service-card">
-          <span>04</span>
-          <h2>Cybersecurity</h2>
-          <p>Security-focused technology practices, assessments and infrastructure protection.</p>
+        <article class="content-card">
+          <span class="card-symbol">◇</span>
+          <h3>Cybersecurity</h3>
+          <p>Security assessments, risk-aware practices and support for stronger technology protection.</p>
         </article>
-
-        <article class="service-card">
-          <span>05</span>
-          <h2>AI & Automation</h2>
-          <p>Intelligent automation and AI-enabled workflows to improve business processes.</p>
+        <article class="content-card">
+          <span class="card-symbol">✦</span>
+          <h3>AI & Automation</h3>
+          <p>Intelligent automation opportunities to streamline processes and reduce repetitive work.</p>
         </article>
-
-        <article class="service-card">
-          <span>06</span>
-          <h2>DevOps & Integration</h2>
-          <p>Deployment automation, system integration and development operations support.</p>
+        <article class="content-card">
+          <span class="card-symbol">⟳</span>
+          <h3>DevOps & Integration</h3>
+          <p>Development workflows, system integration and deployment processes that improve delivery.</p>
         </article>
-
       </div>
     </div>
   </section>
+
+  <section class="page-cta">
+    <h2>Have a Technology Requirement?</h2>
+    <p>Tell us what you are looking to achieve. We would be happy to discuss your requirements.</p>
+    <a href="contact.html">Discuss Your Project</a>
+  </section>
 </main>
 
-<!-- Add shared footer here -->
-
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand"><strong>Intellisoft Infra</strong><p>Empowering Businesses Through Intelligent Technology.</p></div>
+    <div><strong>Explore</strong><div class="footer-links">
+      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a>
+      <a href="solutions.html">Solution</a><a href="support.html">Support</a><a href="contact.html">Contact Us</a>
+    </div></div>
+    <div><strong>Legal</strong><div class="footer-links">
+      <a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a href="cookie-policy.html">Cookie Policy</a>
+    </div></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span class="current-year"></span> Intellisoft Infra. All rights reserved.</span>
+    <span>Empowering Businesses Through Intelligent Technology.</span>
+  </div>
+</footer>
+<script>document.querySelectorAll(".current-year").forEach(el => el.textContent = new Date().getFullYear());</script>
 </body>
 </html>
-
