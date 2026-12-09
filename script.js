@@ -1,13 +1,28 @@
 document.addEventListener("DOMContentLoaded", function () {
-  /* Highlight the current page in the main navigation */
-  var path = window.location.pathname.split("/").pop();
-  var currentPage = path === "" ? "index.html" : path;
-  if (currentPage.indexOf(".") === -1) currentPage += ".html"; /* extensionless URLs */
+  /* Highlight the current page in the main navigation using clean URLs */
+  var currentPath = window.location.pathname.replace(/\\/+/g, "/");
+  if (currentPath.length > 1 && currentPath.endsWith("/")) {
+    currentPath = currentPath.slice(0, -1);
+  }
 
-  document.querySelectorAll("nav a").forEach(function (link) {
-    if (link.getAttribute("href") === currentPage) {
+  document.querySelectorAll("#main-nav a").forEach(function (link) {
+    var linkPath;
+    try {
+      linkPath = new URL(link.getAttribute("href"), window.location.origin).pathname;
+    } catch (error) {
+      return;
+    }
+
+    if (linkPath.length > 1 && linkPath.endsWith("/")) {
+      linkPath = linkPath.slice(0, -1);
+    }
+
+    if (linkPath === currentPath) {
       link.classList.add("active");
       link.setAttribute("aria-current", "page");
+    } else {
+      link.classList.remove("active");
+      link.removeAttribute("aria-current");
     }
   });
 
